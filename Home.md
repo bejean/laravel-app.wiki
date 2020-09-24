@@ -1,4 +1,5 @@
 Welcome to the laravel-app wiki!
 
-JavaScript & CSS Scaffolding
-[https://laravel.com/docs/7.x/frontend](https://laravel.com/docs/7.x/frontend)
+# Elasticsearch
+https://github.com/laravel/laravel/tree/v8.0.0
+composer require cviebrock/laravel-elasticsearch
